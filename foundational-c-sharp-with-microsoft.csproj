@@ -6,7 +6,7 @@
     <RootNamespace>foundational_c_sharp_with_microsoft</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>Class2</StartupObject>
+    <StartupObject></StartupObject>
   </PropertyGroup>
 
 </Project>
