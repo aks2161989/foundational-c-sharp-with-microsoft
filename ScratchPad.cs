@@ -1,9 +1,6 @@
-﻿var message = "Hello";
-var favorite = 42;
-var average = 87.5;
+﻿using System.Text;
 
-Console.WriteLine(message);
-Console.WriteLine(favorite);
-Console.WriteLine(average);
-Console.WriteLine("Windows " + 1 + 1);
-Console.WriteLine(5 / 10);
+StringBuilder stringBuilder = new StringBuilder();
+stringBuilder.Append("Hello, ");
+stringBuilder.Append("world!");
+Console.WriteLine(stringBuilder);
